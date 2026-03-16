@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@fontsource/young-serif";
+
+@theme {
+  --font-serif: "Young Serif", serif;
+  --font-pixel: "Pixelify Sans", sans-serif;
+  --font-nothing: "Inter", sans-serif;
+}
